@@ -38,6 +38,12 @@ dialog img{display:block;max-width:96vw;max-height:90vh;object-fit:contain;curso
 
 #catalogues .g2{align-items:start;grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr)}
 @media(max-width:760px){#catalogues .g2{grid-template-columns:1fr}#catalogues .g2>figure:first-child{width:100%;max-width:440px}}
+
+/* Flyers A5 : vignettes uniformes, sans étirement des légendes */
+#a5 .g3{align-items:start}
+#a5 .g3>figure{align-self:start}
+#a5 .g3>figure>.z{display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;background:var(--bg)}
+#a5 .g3>figure>.z>img{width:100%;height:100%;object-fit:contain}
 </style></head><body>
 <header><div class="w">
 <h1>Graphiste &amp; <span>web designer</span></h1>
